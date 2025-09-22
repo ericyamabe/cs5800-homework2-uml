@@ -1,0 +1,20 @@
+@startuml
+object "<u>c1Instructor:Instructor</u>" as c1Instructor {
+    firstName = Nima
+    lastName = Davarpanah
+    officeNumber = 3-2636
+}
+object "<u>c1Textbook:Textbook</u>" as c1Textbook {
+    author = Robert Cecil Martin
+    publisher = Pearson
+    title = CleanCode:A Handbook of Agile Software Craftsmanship
+}
+object "<u>c1:Course</u>" as c1 {
+    name = CS5800 - Advanced Software Engineering
+    Instructor = c1Instructor
+    Textbook = c1Textbook
+}
+object "<u>c2:Course</u>" as c2
+c1 o-- c1Textbook
+c1 o-- c1Instructor
+@enduml

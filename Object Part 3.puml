@@ -1,0 +1,16 @@
+@startuml
+object "<u>ships[0]:Ship</u>" as Ship{
+    name = Titanic
+    yearBuilt = March31st,1909
+}
+object "<u>ships[1]:CruiseShip</u>" as CruiseShip{
+    name = MVGemini
+    yearBuilt = May30th,1991
+    maxNumberPassengers = 100
+}
+object "<u>ships[2]:CargoShip</u>" as CargoShip{
+    name = EverGiven
+    yearBuilt = September25th,2018
+    cargoCapacityInTonnage = 220940
+}
+@enduml

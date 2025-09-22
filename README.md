@@ -1,1 +1,3 @@
-# cs5800-homework2-uml
+# CPP CS5800 Homework 2 - UML
+
+Fall 2025

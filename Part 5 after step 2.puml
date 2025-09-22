@@ -1,0 +1,25 @@
+@startuml
+object "<u>phpDemo1:Folder</u>" as phpDemo1
+object "<u>Source Files:Folder</u>" as sf
+object "<u>Include Path:Folder</u>" as ip
+object "<u>Remote Files:Folder</u>" as rf
+phpDemo1 <-- sf
+phpDemo1 <-- ip
+phpDemo1 <-- rf
+
+object "<u>.phalcon:Folder</u>" as phal
+object "<u>cache:Folder</u>" as cache
+object "<u>public:Folder</u>" as public
+
+sf <-- phal
+sf <-- cache
+sf <-- public
+
+object "<u>.htaccess:File</u>" as htaccess
+object "<u>.htrouter.php:File</u>" as htrouter
+object "<u>index.html:File</u>" as index
+
+sf <-- htaccess
+sf <-- htrouter
+sf <-- index
+@enduml
