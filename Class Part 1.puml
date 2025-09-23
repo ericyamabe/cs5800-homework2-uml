@@ -1,5 +1,5 @@
 @startuml
-class Employee {
+abstract class Employee {
     - String firstName
     - String lastName
     - String socialSecurityNumber
